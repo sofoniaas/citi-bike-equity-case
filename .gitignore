@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Raw Citi Bike trip files (too large for GitHub; see README)
+data/raw/
+
+# Secrets
+.env
