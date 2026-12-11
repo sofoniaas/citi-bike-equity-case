@@ -1,0 +1,13 @@
+STEP 4 METHOD NOTES
+- Stations: GBFS roster, Oct 1, 2026 (~3:04-3:09 PM ET), NYC only (official borough boundaries).
+- Main run uses stations with is_installed == 1. Sensitivity run uses is_renting == 1.
+- Proximity = 400 m STRAIGHT-LINE distance from a station. This is geographic proximity,
+  NOT walking access. Street-network walksheds will be smaller, especially in
+  outer-borough street layouts.
+- 'Share of tract area within 400 m' is a share of LAND AREA, not of residents.
+- 'Estimated residents within 400 m' ASSUMES residents are spread uniformly across each
+  tract (population x area share). This is an assumption, not a measured count. It is
+  least reliable in tracts with large parks, cemeteries, rail yards or industrial land.
+- Tract boundaries are NYC DCP 2020 tracts clipped to the shoreline, so circles over
+  water or New Jersey add no area.
+- Population: ACS 2020-2024 5-year estimate (B01003), which has a margin of error.

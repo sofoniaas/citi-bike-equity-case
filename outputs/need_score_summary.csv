@@ -1,0 +1,47 @@
+section,item,value
+setup,measures used,"poverty200_share, no_car_share, transit_penalty_min, transit_gap_share"
+tracts,all tracts,2325
+tracts,residential (population >= 100),2228
+tracts,ranked (all measures available),2218
+tracts,high need (top 20%),444
+tracts,high need in every drop-one-measure variant (stable),109
+tracts,high-need tracts with a small-base warning,3
+residents,residents in high-need tracts,1806590
+benchmark (median across tracts),poverty200_share: high-need tracts,0.511
+benchmark (median across tracts),poverty200_share: all ranked tracts,0.312
+benchmark (median across tracts),no_car_share: high-need tracts,0.665
+benchmark (median across tracts),no_car_share: all ranked tracts,0.508
+benchmark (median across tracts),transit_penalty_min: high-need tracts,23.728
+benchmark (median across tracts),transit_penalty_min: all ranked tracts,16.871
+benchmark (median across tracts),transit_gap_share: high-need tracts,0.143
+benchmark (median across tracts),transit_gap_share: all ranked tracts,0.0
+high need by station access,uncovered: tracts,207
+high need by station access,uncovered: residents,788812
+high need by station access,partly covered: tracts,85
+high need by station access,partly covered: residents,374836
+high need by station access,covered: tracts,152
+high need by station access,covered: residents,642942
+high need by station access,no proximity data: tracts,0
+high need by station access,no proximity data: residents,0
+high need by borough,Bronx: tracts / uncovered tracts,175 / 61
+high need by borough,Bronx: residents in uncovered high-need tracts,243359
+high need by borough,Brooklyn (Kings): tracts / uncovered tracts,120 / 54
+high need by borough,Brooklyn (Kings): residents in uncovered high-need tracts,190497
+high need by borough,Manhattan (New York): tracts / uncovered tracts,33 / 0
+high need by borough,Manhattan (New York): residents in uncovered high-need tracts,0
+high need by borough,Queens: tracts / uncovered tracts,95 / 71
+high need by borough,Queens: residents in uncovered high-need tracts,264915
+high need by borough,Staten Island (Richmond): tracts / uncovered tracts,21 / 21
+high need by borough,Staten Island (Richmond): residents in uncovered high-need tracts,90041
+cutoff comparison,top 10%: tracts / uncovered,222 / 93
+cutoff comparison,top 25%: tracts / uncovered,555 / 259
+cutoff comparison,top 33%: tracts / uncovered,733 / 347
+cutoff comparison,top 20%: tracts / uncovered,444 / 207
+income cross-check,"rank correlation, need score vs median income",-0.695
+income cross-check,median tract income: high need / other ranked,"49,956 / 90,111"
+agreement between measures,"rank correlation, poverty200_share vs no_car_share",0.377
+agreement between measures,"rank correlation, poverty200_share vs transit_penalty_min",0.01
+agreement between measures,"rank correlation, poverty200_share vs transit_gap_share",-0.223
+agreement between measures,"rank correlation, no_car_share vs transit_penalty_min",-0.525
+agreement between measures,"rank correlation, no_car_share vs transit_gap_share",-0.635
+agreement between measures,"rank correlation, transit_penalty_min vs transit_gap_share",0.447

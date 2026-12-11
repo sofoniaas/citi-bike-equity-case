@@ -1,0 +1,12 @@
+month,source_file,rows_read,valid_trips
+January 2026,202601-citibike-tripdata_1.csv,1000000,1000000
+January 2026,202601-citibike-tripdata_2.csv,816391,816391
+April 2026,202604-citibike-tripdata-part1.csv,965093,965093
+April 2026,202604-citibike-tripdata-part2.csv,965093,965093
+April 2026,202604-citibike-tripdata-part3.csv,965093,965093
+April 2026,202604-citibike-tripdata-part4.csv,965092,965092
+July 2026,202607-citibike-tripdata_1.csv,1000000,1000000
+July 2026,202607-citibike-tripdata_2.csv,1000000,1000000
+July 2026,202607-citibike-tripdata_3.csv,1000000,1000000
+July 2026,202607-citibike-tripdata_4.csv,1000000,1000000
+July 2026,202607-citibike-tripdata_5.csv,993137,993137

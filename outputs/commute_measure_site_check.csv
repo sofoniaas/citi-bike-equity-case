@@ -1,0 +1,36 @@
+site_id,cluster,residents_within_400m,share_high_need_current,share_high_need_new
+B01,East New York,5028,0.94,0.94
+B02,East New York,6276,0.28,0.37
+B03,East New York,2983,0.18,0.18
+B04,East New York,2253,0.68,0.68
+B05,East New York,1444,1.0,1.0
+B06,East New York,4428,0.93,0.93
+L1,East New York,3685,0.01,0.01
+L3,East New York,5999,0.94,0.94
+X01,Soundview,15246,0.91,0.91
+X02,Soundview,14409,1.0,1.0
+X03,Soundview,12657,0.71,0.71
+X04,Soundview,11161,0.58,0.76
+X05,Soundview,10659,0.82,0.82
+X06,Soundview,7636,0.58,1.0
+X07,Soundview,5594,0.63,0.78
+X09,Soundview,7685,0.91,0.91
+X08,Soundview,4547,0.99,0.99
+X10,Soundview,8027,0.31,1.0
+X11,Soundview,10630,0.13,0.86
+C01,Canarsie,6323,0.29,0.29
+C02,Canarsie,5600,0.31,0.22
+C03,Canarsie,6552,0.41,0.11
+C04,Canarsie,6983,0.81,0.75
+C05,Canarsie,6874,0.68,0.01
+C06,Canarsie,7430,0.58,0.0
+C07,Canarsie,7211,0.99,0.37
+C08,Canarsie,6184,0.95,0.78
+C09,Canarsie,6250,0.89,0.47
+P01,Parkchester,15648,0.89,0.9
+P02,Parkchester,11031,0.86,0.74
+P03,Parkchester,11461,0.8,0.8
+P04,Parkchester,6561,0.62,0.99
+P05,Parkchester,6408,0.5,0.77
+P06,Parkchester,4476,0.77,0.77
+P07,Parkchester,12387,0.48,0.62

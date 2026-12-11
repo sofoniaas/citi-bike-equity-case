@@ -1,0 +1,9 @@
+period,rideable_type,valid_trips,average_duration_minutes,median_duration_minutes,p90_duration_minutes,minimum_duration_minutes,maximum_duration_minutes,zero_minute_trips,zero_minute_trip_percent
+April 2026,electric_bike,2790600,12.62,9.1,24.31,1.0,1499.97,0,0.0
+April 2026,classic_bike,1069771,14.11,8.67,26.98,1.0,1500.92,0,0.0
+Combined Jan + Apr + Jul 2026,electric_bike,7779435,12.47,9.05,24.17,0.08,1499.97,0,0.0
+Combined Jan + Apr + Jul 2026,classic_bike,2890464,14.36,8.56,26.47,1.0,1500.92,0,0.0
+January 2026,electric_bike,1317343,9.95,7.5,18.9,0.08,904.4,0,0.0
+January 2026,classic_bike,499048,13.58,7.51,21.78,1.0,1499.96,0,0.0
+July 2026,electric_bike,3671492,13.27,9.69,25.74,1.0,1499.93,0,0.0
+July 2026,classic_bike,1321645,14.86,8.93,27.64,1.0,1500.64,0,0.0

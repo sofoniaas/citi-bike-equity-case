@@ -1,0 +1,12 @@
+acs_year,variable,label,concept
+2024,B01003_001,Estimate!!Total,Total Population
+2024,B17001_001,Estimate!!Total:,Poverty Status in the Past 12 Months by Sex by Age
+2024,B17001_002,Estimate!!Total:!!Income in the past 12 months below poverty level:,Poverty Status in the Past 12 Months by Sex by Age
+2024,B19013_001,Estimate!!Median household income in the past 12 months (in 2024 inflation-adjusted dollars),Median Household Income in the Past 12 Months (in 2024 Inflation-Adjusted Dollars)
+2024,B08201_001,Estimate!!Total:,Household Size by Vehicles Available
+2024,B08201_002,Estimate!!Total:!!No vehicle available,Household Size by Vehicles Available
+2024,B08301_001,Estimate!!Total:,Means of Transportation to Work
+2024,B08301_010,Estimate!!Total:!!Public transportation:,Means of Transportation to Work
+2024,B08301_018,Estimate!!Total:!!Bicycle,Means of Transportation to Work
+2024,B08301_019,Estimate!!Total:!!Walked,Means of Transportation to Work
+2024,B08301_021,Estimate!!Total:!!Worked from home,Means of Transportation to Work

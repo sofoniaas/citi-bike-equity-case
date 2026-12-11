@@ -1,0 +1,14 @@
+variable,label
+B08136_001E,Estimate!!Aggregate travel time to work (in minutes):
+B08136_002E,"Estimate!!Aggregate travel time to work (in minutes):!!Car, truck, or van:"
+B08136_003E,"Estimate!!Aggregate travel time to work (in minutes):!!Car, truck, or van:!!Drove alone"
+B08136_004E,"Estimate!!Aggregate travel time to work (in minutes):!!Car, truck, or van:!!Carpooled:"
+B08136_005E,"Estimate!!Aggregate travel time to work (in minutes):!!Car, truck, or van:!!Carpooled:!!In 2-person carpool"
+B08136_006E,"Estimate!!Aggregate travel time to work (in minutes):!!Car, truck, or van:!!Carpooled:!!In 3-or-more-person carpool"
+B08136_007E,Estimate!!Aggregate travel time to work (in minutes):!!Public transportation:
+B08136_008E,Estimate!!Aggregate travel time to work (in minutes):!!Public transportation:!!Bus
+B08136_009E,"Estimate!!Aggregate travel time to work (in minutes):!!Public transportation:!!Subway or elevated rail, Light rail, streetcar, or trolley (carro público in Puerto Rico):"
+B08136_010E,Estimate!!Aggregate travel time to work (in minutes):!!Public transportation:!!Long-distance train or commuter rail or Ferryboat:
+B08136_011E,Estimate!!Aggregate travel time to work (in minutes):!!Walked
+B08136_012E,"Estimate!!Aggregate travel time to work (in minutes):!!Taxi or ride-hailing services, motorcycle, bicycle, or other means"
+NAME,Geographic Area Name

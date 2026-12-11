@@ -1,0 +1,5 @@
+period,rideable_type,valid_trips,average_duration_minutes,median_duration_minutes,p90_duration_minutes,minimum_duration_minutes,maximum_duration_minutes,zero_minute_trips,zero_minute_trip_percent
+January 2026,All bike types,1816391,10.95,7.5,19.64,0.08,1499.96,0,0.0
+April 2026,All bike types,3860371,13.03,8.99,25.03,1.0,1500.92,0,0.0
+July 2026,All bike types,4993137,13.69,9.5,26.22,1.0,1500.64,0,0.0
+Combined Jan + Apr + Jul 2026,All bike types,10669899,12.99,8.93,24.77,0.08,1500.92,0,0.0

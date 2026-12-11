@@ -1,0 +1,29 @@
+section,item,value
+measure,ranked tracts,2218
+measure,tracts using borough median car time (few car commuters),38
+measure,tracts with no transit commuters (borough median penalty used),0
+measure,"median avg transit commute, min",54.9
+measure,"median avg car commute, min",38.0
+measure,"median transit penalty, min",16.9
+"median transit penalty by borough, min",Bronx,21.4
+"median transit penalty by borough, min",Brooklyn (Kings),14.9
+"median transit penalty by borough, min",Manhattan (New York),-0.4
+"median transit penalty by borough, min",Queens,19.6
+"median transit penalty by borough, min",Staten Island (Richmond),27.6
+rank correlation with transit penalty,poverty200_share,0.01
+rank correlation with transit penalty,no_car_share,-0.525
+rank correlation with transit penalty,transit_gap_share,0.447
+rank correlation with transit penalty,long_transit_share,0.743
+high-need list,current list (60+ min share),444
+high-need list,new list (transit penalty),444
+high-need list,in both lists,330
+high-need tracts by borough (current / new),Bronx,150 / 175
+high-need tracts by borough (current / new),Brooklyn (Kings),133 / 120
+high-need tracts by borough (current / new),Manhattan (New York),17 / 33
+high-need tracts by borough (current / new),Queens,119 / 95
+high-need tracts by borough (current / new),Staten Island (Richmond),25 / 21
+sites: avg share of nearby residents in high-need tracts (current / new),Canarsie,0.66 / 0.33
+sites: avg share of nearby residents in high-need tracts (current / new),East New York,0.62 / 0.63
+sites: avg share of nearby residents in high-need tracts (current / new),Parkchester,0.70 / 0.80
+sites: avg share of nearby residents in high-need tracts (current / new),Soundview,0.69 / 0.89
+sites,sites below 50% high-need under new measure,"B02, B03, L1, C01, C02, C03, C05, C06, C07, C09"

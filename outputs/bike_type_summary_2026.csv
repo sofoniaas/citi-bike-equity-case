@@ -1,0 +1,9 @@
+period,rideable_type,trips,percent_of_valid_trips
+January 2026,electric_bike,1317343,72.53
+January 2026,classic_bike,499048,27.47
+April 2026,electric_bike,2790600,72.29
+April 2026,classic_bike,1069771,27.71
+July 2026,electric_bike,3671492,73.53
+July 2026,classic_bike,1321645,26.47
+Combined Jan + Apr + Jul 2026,electric_bike,7779435,72.91
+Combined Jan + Apr + Jul 2026,classic_bike,2890464,27.09

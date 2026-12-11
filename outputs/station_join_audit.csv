@@ -1,0 +1,23 @@
+check,value,note
+station_information snapshot time (ET),2026-10-01 15:03:59,
+station_status snapshot time (ET),2026-10-01 15:09:02,
+station_information rows,2520,
+station_status rows,2520,
+Duplicate station_id in information,0,
+Duplicate station_id in status,0,
+Stations in both feeds,2520,
+Stations in information only,0,no status: availability unknown
+Stations in status only,0,no coordinates: cannot be mapped
+Stations without usable coordinates,0,
+Borough polygons loaded,5,name column: boroname
+Borough assignment: inside,2411,
+Borough assignment: outside,109,
+Tract assignment: inside,2411,
+Stations whose tract is in a different borough,0,
+NYC stations kept,2411,
+NYC stations without a tract,0,
+NYC stations with is_installed == 1,2341,
+NYC stations with is_renting == 1,2328,
+NYC stations with capacity == 0,46,listed in roster with no docks; review before treating as service
+NYC stations with placeholder last_reported,67,
+Stations listed in exceptions file,176,

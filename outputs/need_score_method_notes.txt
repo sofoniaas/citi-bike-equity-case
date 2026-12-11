@@ -1,0 +1,18 @@
+need_score.py v3 method notes
+Measures used: ['poverty200_share', 'no_car_share', 'transit_penalty_min', 'transit_gap_share']; weights {'poverty200_share': 1, 'no_car_share': 1, 'transit_penalty_min': 1, 'transit_gap_share': 1}.
+poverty200_share = C17002_002E..007E / C17002_001E (residents for whom poverty status is known).
+no_car_share = B08201_002E / B08201_001E (households).
+transit_penalty_min = avg transit commute - avg car commute (minutes), from B08134 bins
+  (transit 062-070 over 061; car/truck/van 012-020 over 011), bin midpoints [5, 12, 17, 22, 27, 32, 39.5, 52, 75]; 60+ min valued at 75 (assumption).
+  Car time uses the borough median where a tract has fewer than 30 car commuters.
+  Drivers and transit riders from the same tract may commute to different places, so part of the gap reflects destinations.
+  B08136 (aggregate minutes) was not used: suppressed for most NYC tracts.
+long_transit_share (v2 measure, kept for reference only) = B08134_070E / B08134_061E.
+transit_gap_share = share of tract area more than 800 m straight-line from a subway entrance
+  (MTA Subway Entrances and Exits: 2024, data.ny.gov i9wp-a4ja); straight-line, not walking distance.
+Data: ACS 2020-2024 5-year estimates, 2020 tracts. Negative Census codes treated as missing.
+Ranked: population >= 100 and every measure available. Percentile ranks, weighted average.
+High need = top 20%. Stable high need = high need in the full score and in every drop-one-measure score.
+small_base_flag = fewer than 50 households or transit commuters (estimate may be unreliable; flagged, not dropped).
+Margins of error not yet used. Median income is a cross-check only.
+Tract values describe places, not individual riders (ecological inference).

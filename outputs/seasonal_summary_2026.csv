@@ -1,0 +1,4 @@
+month,total_rows,unique_ride_ids,duplicate_ride_id_count,valid_trips,calendar_days,trips_per_day,active_stations,member_trips,member_share,casual_trips,casual_share,unknown_rider_type_trips,missing_start_station_id,missing_end_station_id,unreadable_started_at,unreadable_ended_at,active_station_ids_raw,excluded_nj_station_ids,excluded_depot_test_ids
+January 2026,1816391,1816391,0,1816391,31,58593.26,2198,1653344,0.9102,163047,0.0898,0,1334,8799,0,0,2272,37,6
+April 2026,3860371,3860371,0,3860371,30,128679.03,2227,3245467,0.8407,614904,0.1593,0,1939,10498,0,0,2347,53,6
+July 2026,4993137,4993137,0,4993137,31,161068.94,2296,3969633,0.795,1023504,0.205,0,3028,15181,0,0,2418,58,5

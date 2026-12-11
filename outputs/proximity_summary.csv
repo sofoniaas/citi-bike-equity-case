@@ -1,0 +1,7 @@
+scope,tracts,tracts_with_residents,population,res_tracts_no_area_within_400m_installed,res_tracts_with_station_inside_installed,est_residents_within_400m_uniform_installed,est_share_residents_within_400m_uniform_installed,res_tracts_no_area_within_400m_renting,res_tracts_with_station_inside_renting,est_residents_within_400m_uniform_renting,est_share_residents_within_400m_uniform_renting
+NYC,2325,2243,8483844.0,1030,997,4861645,0.573,1030,995,4861562,0.573
+Bronx,361,348,1404779.0,151,156,824605,0.587,151,156,824550,0.587
+Brooklyn (Kings),804,779,2631580.0,317,364,1591606,0.6048,317,364,1591606,0.6048
+Manhattan (New York),310,304,1629477.0,0,270,1616443,0.992,0,268,1616414,0.992
+Queens,724,690,2323052.0,440,207,828991,0.3569,440,207,828991,0.3569
+Staten Island (Richmond),126,122,494956.0,122,0,0,0.0,122,0,0,0.0

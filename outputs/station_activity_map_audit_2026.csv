@@ -1,0 +1,12 @@
+month,source_file,rows_read,valid_mapped_starts,excluded_nj_starts,excluded_depot_test_starts,starts_with_respelled_id
+January 2026,202601-citibike-tripdata_1.csv,1000000,999425,0,105,3152
+January 2026,202601-citibike-tripdata_2.csv,816391,815455,0,72,2668
+April 2026,202604-citibike-tripdata-part1.csv,965093,964562,0,115,2809
+April 2026,202604-citibike-tripdata-part2.csv,965093,964514,0,122,2466
+April 2026,202604-citibike-tripdata-part3.csv,965093,964370,0,93,2584
+April 2026,202604-citibike-tripdata-part4.csv,965092,964529,0,127,2845
+July 2026,202607-citibike-tripdata_1.csv,1000000,999324,0,155,2668
+July 2026,202607-citibike-tripdata_2.csv,1000000,999239,0,98,2218
+July 2026,202607-citibike-tripdata_3.csv,1000000,999243,0,102,2409
+July 2026,202607-citibike-tripdata_4.csv,1000000,999255,0,146,2549
+July 2026,202607-citibike-tripdata_5.csv,993137,992384,0,163,2255

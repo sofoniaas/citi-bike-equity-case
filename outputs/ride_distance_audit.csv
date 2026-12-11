@@ -1,0 +1,12 @@
+month,file,rows,unreadable_or_negative_time,missing_station_or_location,round_trips,trips_measured
+January 2026,202601-citibike-tripdata_1.csv,1000000,0,3884,14672,981444
+January 2026,202601-citibike-tripdata_2.csv,816391,0,6462,12441,797488
+April 2026,202604-citibike-tripdata-part1.csv,965093,0,1157,21060,942876
+April 2026,202604-citibike-tripdata-part2.csv,965093,0,5377,21459,938257
+April 2026,202604-citibike-tripdata-part3.csv,965093,0,5878,18013,941202
+April 2026,202604-citibike-tripdata-part4.csv,965092,0,922,16875,947295
+July 2026,202607-citibike-tripdata_1.csv,1000000,0,1929,27927,970144
+July 2026,202607-citibike-tripdata_2.csv,1000000,0,6210,21030,972760
+July 2026,202607-citibike-tripdata_3.csv,1000000,0,2136,30628,967236
+July 2026,202607-citibike-tripdata_4.csv,1000000,0,7099,19102,973799
+July 2026,202607-citibike-tripdata_5.csv,993137,0,1910,18025,973202
