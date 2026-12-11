@@ -59,4 +59,4 @@ The trip-level scripts (`seasonal_summary.py`, `ride_distance.py`, `station_acti
 
 ## Team
 
-Built with my teammates [add names]. Thank you to our Citi advisors for their guidance.
+Built with my teammates Jhon Arizaga, Daniel Lipinski, Eyuel Amare, Seojun Moon, and Aron Workneh. Thank you to our Citi advisors for their guidance.
